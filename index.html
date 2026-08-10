@@ -47,14 +47,24 @@
 
         .media-container {
             margin: 20px 0;
-            display: flex;
-            justify-content: center;
         }
 
-        video {
-            max-width: 100%;
-            height: auto;
+        /* 16:9 响应式视频容器 */
+        .video-box {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
             border-radius: 8px;
+        }
+
+        .video-box iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
         }
     </style>
 </head>
@@ -65,12 +75,18 @@
         <h1>LXYSYTFAMILY</h1>
         <p>页面正在准备中...</p>
 
-        <!-- 播放 GitHub Releases 托管的大视频 -->
+        <!-- B站视频嵌入 -->
         <div class="media-container">
-            <video controls width="100%">
-                <source src="https://github.com/PengLeyi/Family/releases/download/v1.0/video.mp4" type="video/mp4">
-                您的浏览器不支持 HTML5 视频播放。
-            </video>
+            <div class="video-box">
+                <iframe 
+                    src="//player.bilibili.com/player.html?bvid=BV1TCMvzJEtp&high_quality=1&danmaku=0" 
+                    scrolling="no" 
+                    border="0" 
+                    frameborder="no" 
+                    framespacing="0" 
+                    allowfullscreen="true">
+                </iframe>
+            </div>
         </div>
     </div>
 
