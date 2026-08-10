@@ -66,6 +66,15 @@
             height: 100%;
             border: 0;
         }
+
+        /* 图片自适应与居中样式 */
+        .media-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            display: block;
+            margin: 0 auto;
+        }
     </style>
 </head>
 
@@ -79,7 +88,7 @@
         <div class="media-container">
             <div class="video-box">
                 <iframe 
-                    src="//player.bilibili.com/player.html?bvid=BV1TCMvzJEtp&high_quality=1&danmaku=0" 
+                    src="//player.bilibili.com/player.html?bvid=BV1U3uo6eE5M&high_quality=1&danmaku=0" 
                     scrolling="no" 
                     border="0" 
                     frameborder="no" 
@@ -87,6 +96,11 @@
                     allowfullscreen="true">
                 </iframe>
             </div>
+        </div>
+
+        <!-- 视频下方的图片 -->
+        <div class="media-container">
+            <img src="image.jpg" alt="图片">
         </div>
     </div>
 
